@@ -1,4 +1,4 @@
-### Server-Sent Events 简称SSE
+### Server-Sent Events
 ```txt
    严格地说，HTTP协议无法做到服务器主动推送信息，变通实现方式是服务器向客户端声明，接下来要发送的是流信息。所以服务器向浏览器发送的SSE数据，必须是UTF-8编码的文本，具有如下的HTTP头信息。
 ```
@@ -12,7 +12,7 @@ Connection: keep-alive
 <img alt="image" src="https://github.com/user-attachments/assets/29ccdfb1-f329-46d8-a025-4d17e85f9751" />
 
 
-### SSE协议编码规范
+### 协议编码规范
 每次发送信息，由若干个Message组成，每个Message之间用\n\n分隔。（注意Message协议定义)
 
 ```txt
