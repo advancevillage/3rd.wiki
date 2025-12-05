@@ -1,12 +1,13 @@
 ### Server-Sent Events
 ```txt
-   严格地说，HTTP协议无法做到服务器主动推送信息，变通实现方式是服务器向客户端声明，接下来要发送的是流信息。所以服务器向浏览器发送的SSE数据，必须是UTF-8编码的文本，具有如下的HTTP头信息。
+   严格地说，HTTP协议无法做到服务器主动推送信息，变通实现方式是服务器向客户端声明，接下来要发送的是流信息。
+所以服务器向浏览器发送的SSE数据，必须是UTF-8编码的文本，具有如下的HTTP头信息。
 ```
 HTTP响应头声明定义：
 ```http
-Content-Type: text/event-stream (必须)
-Cache-Control: no-cache
-Connection: keep-alive
+Content-Type: text/event-stream   声明事件流类型
+Cache-Control: no-cache           禁用缓存确保实时性
+Connection: keep-alive            保持长连接
 ```
 
 <img alt="image" src="https://github.com/user-attachments/assets/29ccdfb1-f329-46d8-a025-4d17e85f9751" />
